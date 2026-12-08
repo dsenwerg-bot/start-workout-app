@@ -1,7 +1,8 @@
-import { AlertTriangle, Info, Lightbulb } from 'lucide-react';
+import { AlertTriangle, ExternalLink, Info, Lightbulb } from 'lucide-react';
 import { MotionDiagram } from '@/components/MotionDiagram';
 import { Sheet } from '@/components/Sheet';
 import type { Exercise, ExercisePrescription } from '@/types';
+import { ExerciseIllustration, hasExerciseIllustration } from './ExerciseIllustration';
 
 interface ExerciseSheetProps {
   open: boolean;
@@ -34,7 +35,21 @@ export function ExerciseSheet({ open, exercise, prescription, onClose }: Exercis
           ) : null}
         </div>
 
-        <MotionDiagram pattern={exercise.pattern} />
+        {hasExerciseIllustration(exercise.id) ? (
+          <ExerciseIllustration exerciseId={exercise.id} />
+        ) : (
+          <MotionDiagram pattern={exercise.pattern} />
+        )}
+
+        <a
+          href="https://www.acefitness.org/resources/everyone/exercise-library/"
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan underline decoration-cyan/30 underline-offset-2"
+        >
+          Фото-инструкция ACE
+          <ExternalLink size={13} />
+        </a>
 
         <section>
           <h3 className="flex items-center gap-2 font-display text-sm font-bold">

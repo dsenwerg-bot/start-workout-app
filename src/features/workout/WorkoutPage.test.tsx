@@ -57,8 +57,12 @@ describe('WorkoutPage', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Техника' }));
 
     const sheet = screen.getByRole('dialog', { name: firstExercise.name });
-    expect(within(sheet).getByRole('img', { name: /Схема движения/ })).toBeInTheDocument();
+    expect(within(sheet).getByRole('img', { name: /Иллюстрация техники/ })).toBeInTheDocument();
     expect(within(sheet).getByText('Как выполнять')).toBeInTheDocument();
+    expect(within(sheet).getByRole('link', { name: /Фото-инструкция ACE/ })).toHaveAttribute(
+      'rel',
+      'noreferrer',
+    );
   });
 
   test('starts with a warm-up, logs a set and offers rest', () => {
