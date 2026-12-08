@@ -1,0 +1,326 @@
+{
+  "leg-press": {
+    "file": "exercises/leg-press.png",
+    "wgerId": 371,
+    "title": "Leg Press",
+    "author": "BFad07",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://wger.de/en/exercise/371"
+  },
+  "machine-chest-press": {
+    "file": "exercises/machine-chest-press.jpg",
+    "wgerId": 129,
+    "title": "Chest Press",
+    "author": "roneydya",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/129"
+  },
+  "lat-pulldown": {
+    "file": "exercises/lat-pulldown.jpg",
+    "wgerId": 158,
+    "title": "Close-grip Lat Pull Down",
+    "author": "Franpol",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/158"
+  },
+  "assisted-pullup": {
+    "file": "exercises/assisted-pullup.png",
+    "wgerId": 152,
+    "title": "Chin Up",
+    "author": "Everkinetic",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://wger.de/en/exercise/152"
+  },
+  "seated-cable-row": {
+    "file": "exercises/seated-cable-row.jpg",
+    "wgerId": 1117,
+    "title": "Seated Cable Row",
+    "author": "Franpol",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1117"
+  },
+  "machine-row": {
+    "file": "exercises/machine-row.jpg",
+    "wgerId": 1725,
+    "title": "Seated Row (Machine)",
+    "author": "barry",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1725"
+  },
+  "machine-shoulder-press": {
+    "file": "exercises/machine-shoulder-press.png",
+    "wgerId": 543,
+    "title": "Shoulder Press, on Machine",
+    "author": "wger.de",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/543"
+  },
+  "cable-triceps": {
+    "file": "exercises/cable-triceps.png",
+    "wgerId": 805,
+    "title": "Tricep Pushdown on Cable",
+    "author": "cshep442",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/805"
+  },
+  "calf-machine": {
+    "file": "exercises/calf-machine.jpg",
+    "wgerId": 146,
+    "title": "Calf Press Using Leg Press Machine",
+    "author": "nate303303",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/146"
+  },
+  "leg-extension": {
+    "file": "exercises/leg-extension.jpg",
+    "wgerId": 369,
+    "title": "Leg Extension",
+    "author": "gustavo5",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://wger.de/en/exercise/369"
+  },
+  "leg-curl": {
+    "file": "exercises/leg-curl.jpg",
+    "wgerId": 366,
+    "title": "Leg Curls (sitting)",
+    "author": "gustavo5",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/366"
+  },
+  "back-extension": {
+    "file": "exercises/back-extension.jpg",
+    "wgerId": 301,
+    "title": "Hyperextensions",
+    "author": "gustavo5",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/301"
+  },
+  "cable-fly": {
+    "file": "exercises/cable-fly.jpg",
+    "wgerId": 323,
+    "title": "Cable Cross-over",
+    "author": "Everkinetic",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/323"
+  },
+  "reverse-fly-machine": {
+    "file": "exercises/reverse-fly-machine.jpg",
+    "wgerId": 487,
+    "title": "Rear Delt Raises",
+    "author": "cshep442",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/487"
+  },
+  "knee-raise": {
+    "file": "exercises/knee-raise.png",
+    "wgerId": 978,
+    "title": "Knee Raises",
+    "author": "clafal",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/978"
+  },
+  "db-bench-press": {
+    "file": "exercises/db-bench-press.jpg",
+    "wgerId": 75,
+    "title": "Benchpress Dumbbells",
+    "author": "Everkinetic",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/75"
+  },
+  "goblet-squat": {
+    "file": "exercises/goblet-squat.jpg",
+    "wgerId": 203,
+    "title": "Dumbbell Goblet Squat",
+    "author": "philip",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/203"
+  },
+  "db-rdl": {
+    "file": "exercises/db-rdl.jpg",
+    "wgerId": 1652,
+    "title": "Dumbbell Romanian Deadlift",
+    "author": "AlucardEvil40",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1652"
+  },
+  "db-row": {
+    "file": "exercises/db-row.jpg",
+    "wgerId": 81,
+    "title": "Bent Over Dumbbell Rows (Single Arm)",
+    "author": "Franpol",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/81"
+  },
+  "db-shoulder-press": {
+    "file": "exercises/db-shoulder-press.jpg",
+    "wgerId": 567,
+    "title": "Shoulder Press, Dumbbells",
+    "author": "Everkinetic",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/567"
+  },
+  "lateral-raise": {
+    "file": "exercises/lateral-raise.jpg",
+    "wgerId": 348,
+    "title": "Lateral Raises",
+    "author": "Everkinetic",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/348"
+  },
+  "db-curl": {
+    "file": "exercises/db-curl.png",
+    "wgerId": 92,
+    "title": "Biceps Curls With Dumbbell",
+    "author": "Everkinetic",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/92"
+  },
+  "overhead-triceps": {
+    "file": "exercises/overhead-triceps.gif",
+    "wgerId": 1519,
+    "title": "Overhead Triceps Extension",
+    "author": "benjamin.yildiz@proton.me",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1519"
+  },
+  "plank": {
+    "file": "exercises/plank.png",
+    "wgerId": 458,
+    "title": "Plank",
+    "author": "utkb",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/458"
+  },
+  "bw-tempo-squat": {
+    "file": "exercises/bw-tempo-squat.png",
+    "wgerId": 1963,
+    "title": "Slow Squat",
+    "author": "Anon#2",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1963"
+  },
+  "reverse-lunge": {
+    "file": "exercises/reverse-lunge.jpg",
+    "wgerId": 999,
+    "title": "Reverse lunges",
+    "author": "philip",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/999"
+  },
+  "split-squat": {
+    "file": "exercises/split-squat.jpg",
+    "wgerId": 988,
+    "title": "Bulgarian split squats left",
+    "author": "Franpol",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/988"
+  },
+  "pushup": {
+    "file": "exercises/pushup.jpg",
+    "wgerId": 1551,
+    "title": "Push-Up",
+    "author": "Settebello",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1551"
+  },
+  "pushup-decline": {
+    "file": "exercises/pushup-decline.png",
+    "wgerId": 1112,
+    "title": "Push-Ups | Decline",
+    "author": "anon1337",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1112"
+  },
+  "glute-bridge": {
+    "file": "exercises/glute-bridge.png",
+    "wgerId": 265,
+    "title": "Glute Bridge",
+    "author": "tdprice12",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/265"
+  },
+  "australian-row": {
+    "file": "exercises/australian-row.jpg",
+    "wgerId": 1198,
+    "title": "Inverted Rows",
+    "author": "Gavru",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1198"
+  },
+  "pullup": {
+    "file": "exercises/pullup.jpg",
+    "wgerId": 475,
+    "title": "Pull-ups",
+    "author": "Imobard",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/475"
+  },
+  "dip-bench": {
+    "file": "exercises/dip-bench.png",
+    "wgerId": 197,
+    "title": "Dips Between Two Benches",
+    "author": "Everkinetic",
+    "license": "CC-BY-SA 3",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+    "source": "https://wger.de/en/exercise/197"
+  },
+  "dip-parallel": {
+    "file": "exercises/dip-parallel.png",
+    "wgerId": 194,
+    "title": "Dips",
+    "author": "cshep442",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://wger.de/en/exercise/194"
+  },
+  "db-floor-press": {
+    "file": "exercises/db-floor-press.jpg",
+    "wgerId": 1084,
+    "title": "Dumbbell Floor Press",
+    "author": "admin",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1084"
+  },
+  "bw-calf-raise": {
+    "file": "exercises/bw-calf-raise.jpg",
+    "wgerId": 1243,
+    "title": "Double Leg Calf Raise",
+    "author": "erikocobra",
+    "license": "CC-BY-SA 4",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+    "source": "https://wger.de/en/exercise/1243"
+  }
+}

@@ -3,6 +3,7 @@ import { MotionDiagram } from '@/components/MotionDiagram';
 import { Sheet } from '@/components/Sheet';
 import type { Exercise, ExercisePrescription } from '@/types';
 import { ExerciseIllustration, hasExerciseIllustration } from './ExerciseIllustration';
+import { ExercisePhoto, getExercisePhoto } from './ExercisePhoto';
 
 interface ExerciseSheetProps {
   open: boolean;
@@ -35,7 +36,9 @@ export function ExerciseSheet({ open, exercise, prescription, onClose }: Exercis
           ) : null}
         </div>
 
-        {hasExerciseIllustration(exercise.id) ? (
+        {getExercisePhoto(exercise.id) ? (
+          <ExercisePhoto exerciseId={exercise.id} />
+        ) : hasExerciseIllustration(exercise.id) ? (
           <ExerciseIllustration exerciseId={exercise.id} />
         ) : (
           <MotionDiagram pattern={exercise.pattern} />
