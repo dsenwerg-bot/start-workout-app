@@ -12,7 +12,7 @@ React 19 + TypeScript + Vite 8 + Tailwind CSS 4 + Zustand (persist в `localStor
 
 ## Состояния
 
-- **Готово:** MVP собран; полный набор тестов зелёный (`npm.cmd run verify` — 104 теста),
+- **Готово:** MVP собран; полный набор тестов зелёный (`npm.cmd run verify` — 106 тестов),
   production build собирается, PWA manifest/service worker/иконки работают, E2E в браузере пройден
   (онбординг → тренировка → заминка → резюме → прогресс), Lighthouse: доступность / лучшие практики /
   SEO = 1.0. Приложение опубликовано: https://dsenwerg-bot.github.io/start-workout-app/
