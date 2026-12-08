@@ -12,10 +12,12 @@ React 19 + TypeScript + Vite 8 + Tailwind CSS 4 + Zustand (persist в `localStor
 
 ## Состояния
 
-- **Готово:** MVP собран; полный набор тестов зелёный (`npm.cmd run verify`), production build
-  собирается, PWA manifest/service worker/иконки работают, E2E в браузере пройден (онбординг →
-  тренировка → заминка → резюме → прогресс), Lighthouse: доступность / лучшие практики / SEO = 1.0.
-  Приложение опубликовано: https://dsenwerg-bot.github.io/start-workout-app/ (GitHub Pages, master/docs).
+- **Готово:** MVP собран; полный набор тестов зелёный (`npm.cmd run verify` — 104 теста),
+  production build собирается, PWA manifest/service worker/иконки работают, E2E в браузере пройден
+  (онбординг → тренировка → заминка → резюме → прогресс), Lighthouse: доступность / лучшие практики /
+  SEO = 1.0. Приложение опубликовано: https://dsenwerg-bot.github.io/start-workout-app/
+  (GitHub Pages, master/docs). Добавлены визуальные схемы движения в «Технике», раздел «Питание»
+  (WHO/Harvard/ISSN/ACSM) и покрытие тестами router guard / навигации / бэкапа.
 - **В работе:** финальный прогон, документация, оффлайн-проверка service worker.
 - **Проблемы:** смещение дат плана при онбординге не в понедельник исправлено
   (`startOfWeek`); «0 кг» попадало в личные рекорды — исправлено; контраст текстов и доступные имена

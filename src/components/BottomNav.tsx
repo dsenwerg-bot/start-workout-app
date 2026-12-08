@@ -22,7 +22,7 @@ export function BottomNav() {
             to={to}
             end={end}
             className={({ isActive }) =>
-              `tap flex min-w-16 flex-col items-center gap-0.5 rounded-3xl px-3 py-2 text-[11px] font-semibold transition ${
+              `tap flex min-w-14 flex-col items-center gap-0.5 rounded-3xl px-2.5 py-2 text-[11px] font-semibold transition ${
                 isActive ? 'text-ink' : 'text-muted hover:text-ink'
               }`
             }
