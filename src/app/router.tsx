@@ -1,5 +1,6 @@
 import { Navigate, Outlet, Route, Routes } from 'react-router-dom';
 import { useAppStore } from '@/features/store/useAppStore';
+import { NutritionPage } from '@/features/nutrition/NutritionPage';
 import { OnboardingPage } from '@/features/onboarding/OnboardingPage';
 import { PlanPage } from '@/features/plan/PlanPage';
 import { ProfilePage } from '@/features/profile/ProfilePage';
@@ -33,6 +34,7 @@ export function AppRoutes() {
           <Route path="/" element={<TodayPage />} />
           <Route path="/plan" element={<PlanPage />} />
           <Route path="/progress" element={<ProgressPage />} />
+          <Route path="/nutrition" element={<NutritionPage />} />
           <Route path="/profile" element={<ProfilePage />} />
         </Route>
         <Route path="/workout/:sessionId" element={<WorkoutPage />} />

@@ -1,10 +1,11 @@
-import { CalendarDays, Home, TrendingUp, User } from 'lucide-react';
+import { CalendarDays, Home, Salad, TrendingUp, User } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 
 const ITEMS = [
   { to: '/', label: 'Сегодня', Icon: Home, end: true },
   { to: '/plan', label: 'План', Icon: CalendarDays, end: false },
   { to: '/progress', label: 'Прогресс', Icon: TrendingUp, end: false },
+  { to: '/nutrition', label: 'Питание', Icon: Salad, end: false },
   { to: '/profile', label: 'Профиль', Icon: User, end: false },
 ];
 
