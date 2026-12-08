@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+dev-dist/
+*.log
+.env
+.env.*
+!.env.example
+.superpowers/
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
