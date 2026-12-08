@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { beforeEach, describe, expect, test } from 'vitest';
 import { EXERCISES } from '@/data/exercises';
@@ -49,6 +49,18 @@ beforeEach(() => {
 });
 
 describe('WorkoutPage', () => {
+  test('opens technique with a visual motion diagram', () => {
+    renderWorkout();
+    fireEvent.click(screen.getByRole('button', { name: 'Начать тренировку' }));
+
+    const firstExercise = EXERCISES[currentSession().template.blocks[0].exerciseId];
+    fireEvent.click(screen.getByRole('button', { name: 'Техника' }));
+
+    const sheet = screen.getByRole('dialog', { name: firstExercise.name });
+    expect(within(sheet).getByRole('img', { name: /Схема движения/ })).toBeInTheDocument();
+    expect(within(sheet).getByText('Как выполнять')).toBeInTheDocument();
+  });
+
   test('starts with a warm-up, logs a set and offers rest', () => {
     renderWorkout();
 

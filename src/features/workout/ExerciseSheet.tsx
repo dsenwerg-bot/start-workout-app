@@ -1,4 +1,5 @@
 import { AlertTriangle, Info, Lightbulb } from 'lucide-react';
+import { MotionDiagram } from '@/components/MotionDiagram';
 import { Sheet } from '@/components/Sheet';
 import type { Exercise, ExercisePrescription } from '@/types';
 
@@ -32,6 +33,8 @@ export function ExerciseSheet({ open, exercise, prescription, onClose }: Exercis
             </span>
           ) : null}
         </div>
+
+        <MotionDiagram pattern={exercise.pattern} />
 
         <section>
           <h3 className="flex items-center gap-2 font-display text-sm font-bold">
